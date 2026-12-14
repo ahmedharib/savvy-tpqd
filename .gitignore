@@ -1,0 +1,20 @@
+# Python & Virtual Environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Datasets (KITTI)
+data/kitti/
+
+# Large Model Weights & ONNX Graphs (reproducible via src/training/ and src/benchmark/export_onnx.py)
+checkpoints/*.pth
+checkpoints/onnx/*.onnx
+
+# OS / IDE Artifacts
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
